@@ -19,23 +19,27 @@ Um cuidado com o **clima do trabalho**: orientar a hora de pausar e trazer levez
 
 | Momento | O que acontece |
 |---|---|
-| **Ligou o computador** | O robô abre sozinho, dá bom dia 🙏 e deseja um dia abençoado |
-| **Durante o trabalho** | Fica pequeno no canto, no notebook, com o balão "Trabalhando..." |
-| **Hora da pausa** | Muda de pose e chama com uma frase sorteada |
-| **Fim do expediente** | Coloca a mochila e se despede |
+| **A partir das 8:00** | O robô aparece, dá bom dia 🙏 e deseja um dia abençoado |
+| **Durante o trabalho** | Mostra "Trabalhando..." por um instante e sai da tela |
+| **Hora da pausa** | Volta com a cor cheia, muda de pose e chama com uma frase sorteada |
+| **Volta do almoço** | Brinca com a barriguinha cheia e chama para recomeçar |
+| **Fim do expediente** | Coloca a mochila, se despede e vai embora |
+
+Os horários podem ser ajustados por quem usa.
 
 ## Lembretes
 
 | Lembrete | Intervalo padrão | Exemplo de recado |
 |---|---|---|
 | 💧 Água | 40 minutos | "Hora da água! Glub glub!" |
-| ☕ Cafezinho e conversa | 1 hora | "Bora tomar um cafezinho?" |
+| ☕ Cafezinho e conversa | 1 hora | "Bora tomar um café? É a hora do cafezinho!" |
 | 🚻 Banheiro | 2 horas | "Aproveita a voltinha e passa no banheiro." |
 
 Os intervalos são uma escolha do projeto e podem ser ajustados por quem usa.
 
 ## Pensado para não atrapalhar
 
+- Fora dos recados, o robô **não ocupa a tela** (há a opção de deixá-lo transparente).
 - Avisos próximos aparecem **em um balão só**.
 - Sem resposta, o robô **pisca e chama de novo**, sem tirar o foco do teclado.
 - A janela **não rouba o foco do teclado**.
@@ -62,7 +66,7 @@ Os intervalos são uma escolha do projeto e podem ser ajustados por quem usa.
 
 ## Situação
 
-Primeira versão funcionando no Windows, com **80 testes automatizados**.
+Primeira versão funcionando no Windows, com **100 testes automatizados**.
 
 Próximos passos: imagem própria do robô bebendo água e, mais adiante, voz.
 
