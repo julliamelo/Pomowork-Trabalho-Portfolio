@@ -19,7 +19,7 @@ Um cuidado com o **clima do trabalho**: orientar a hora de pausar e trazer levez
 
 | Momento | O que acontece |
 |---|---|
-| **A partir das 8:00** | O robô aparece, dá bom dia 🙌🏽 e deseja um dia abençoado |
+| **A partir das 8:00** | O robô aparece, dá bom dia 🙌🏻 e deseja um dia abençoado |
 | **Durante o trabalho** | Depois do clique, vai clareando até sumir da tela |
 | **Hora da pausa** | Volta com a cor cheia, muda de pose e chama com uma frase sorteada |
 | **Volta do almoço** | Brinca com a barriguinha cheia e chama para recomeçar |
