@@ -37,6 +37,7 @@ Os intervalos são uma escolha do projeto e podem ser ajustados por quem usa.
 ## Pensado para não atrapalhar
 
 - Avisos próximos aparecem **em um balão só**.
+- Sem resposta, o robô **pisca e chama de novo**, sem tirar o foco do teclado.
 - A janela **não rouba o foco do teclado**.
 - Cada aviso pode ser adiado por 5 minutos.
 - **Modo reunião** silencia o robô por 1 hora.
@@ -61,7 +62,7 @@ Os intervalos são uma escolha do projeto e podem ser ajustados por quem usa.
 
 ## Situação
 
-Primeira versão funcionando no Windows, com **71 testes automatizados**.
+Primeira versão funcionando no Windows, com **80 testes automatizados**.
 
 Próximos passos: imagem própria do robô bebendo água e, mais adiante, voz.
 
