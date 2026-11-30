@@ -21,9 +21,9 @@ Um personagem no canto da tela que ajuda a **prevenir o burnout e a ansiedade no
 
 **Começo e fim do expediente**
 
-- Dá bom dia pelo nome e chama na volta do almoço.
-- Pergunta até que horas a pessoa vai continuar.
-- Lembra a hora de encerrar e descansar.
+- Dá bom dia pelo nome, pergunta até que horas a pessoa vai e chama na volta do almoço.
+- Avisa quando o horário está chegando.
+- Depois do horário, lembra de encerrar e descansar.
 
 **Respeito ao trabalho**
 
@@ -34,7 +34,7 @@ Um personagem no canto da tela que ajuda a **prevenir o burnout e a ansiedade no
 
 **Meu histórico**
 
-- A própria pessoa vê as pausas dos últimos 30 dias e pode apagar quando quiser.
+- A própria pessoa vê entrada, saída e pausas dos últimos 30 dias e pode apagar quando quiser. Não é registro de ponto.
 
 **Visual**
 
@@ -46,7 +46,7 @@ Os horários podem ser ajustados por quem usa.
 ## Privacidade
 
 - Sem vigiar ninguém: o histórico fica só no computador da pessoa.
-- O app não ouve, não vê e não anota o que a pessoa faz.
+- O app não ouve, não vê e não anota o que a pessoa está fazendo; guarda só horários de uso.
 - Nenhum dado é enviado pela internet.
 
 ## Tecnologias
@@ -67,7 +67,7 @@ Os horários podem ser ajustados por quem usa.
 
 ## Situação
 
-Funcionando no Windows, com **307 testes automatizados**, em fase de uso e melhorias.
+Funcionando no Windows, com **324 testes automatizados**, em fase de uso e melhorias.
 
 ## Quer conhecer o código?
 
