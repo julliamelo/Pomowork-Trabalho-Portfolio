@@ -1,59 +1,60 @@
-# PomoWork · O robozinho de pausas
+# PomoWork · Pausas para prevenir o burnout
 
-Um robozinho que fica no canto da tela e lembra a pessoa de beber água, tomar um cafezinho, levantar e conversar com os colegas, com bom humor.
+Um personagem no canto da tela que ajuda a **prevenir o burnout e a ansiedade no trabalho**: lembra as pausas, a água e a hora de parar, com bom humor.
+
+É um apoio no dia a dia e não substitui acompanhamento profissional.
 
 > **Repositório de portfólio.** Mostra o que o projeto faz. O código-fonte fica em um repositório privado.
 
 ![Telas do PomoWork: bom dia, trabalhando, aviso de pausa e despedida](imagens/telas.png)
 
-## A ideia
+*Imagem de uma versão anterior do visual.*
 
-Um cuidado com o **clima do trabalho**: orientar a hora de pausar e trazer leveza ao dia, **sem vigiar ninguém**.
+## O que ele faz
 
-- Sem cronômetro na tela.
-- Sem registro de tempo trabalhado.
-- Sem perguntas sobre a pessoa.
-- Sem envio de dados pela internet.
+**Pausas ao longo do dia**
 
-## Um dia com o robô
+- 💧 Água.
+- ☕ Cafezinho ou levantar para esticar o corpo, um de cada vez.
+- 💬 Troca de ideia com os colegas, pela manhã e à tarde.
+- 🚻 Banheiro.
 
-| Momento | O que acontece |
-|---|---|
-| **A partir das 8:00** | O robô aparece, dá bom dia pelo nome e deseja um dia abençoado 🙌🏻 |
-| **Durante o trabalho** | Depois do clique, sai pela lateral, clareando até sumir |
-| **Hora da pausa** | Volta com a cor cheia, muda de pose e chama com uma frase sorteada |
-| **Volta do almoço** | Brinca com a barriguinha cheia e chama para recomeçar |
-| **Fim do expediente** | Coloca a mochila, se despede e vai embora |
+**Começo e fim do expediente**
+
+- Dá bom dia pelo nome e chama na volta do almoço.
+- Pergunta até que horas a pessoa vai continuar.
+- Lembra a hora de encerrar e descansar.
+
+**Respeito ao trabalho**
+
+- Com microfone ou câmera em uso, os avisos esperam.
+- Tela bloqueada ou computador parado contam como pausa.
+- Cada aviso pode ser adiado.
+- A janela não rouba o foco do teclado.
+
+**Meu histórico**
+
+- A própria pessoa vê as pausas dos últimos 30 dias e pode apagar quando quiser.
+
+**Visual**
+
+- Personagem com movimento, que muda conforme o momento.
+- A fala aparece em um cartão ao lado, depois que o personagem chega.
 
 Os horários podem ser ajustados por quem usa.
 
-## Lembretes
+## Privacidade
 
-| Lembrete | Intervalo padrão | Exemplo de recado |
-|---|---|---|
-| 💧 Água | 40 minutos | "Hora da água! Glub glub!" |
-| ☕ Cafezinho e conversa | 1 hora | "Bora tomar um café? É a hora do cafezinho!" |
-| 🚻 Banheiro | 2 horas | "Aproveita a voltinha e passa no banheiro." |
-
-Os intervalos são uma escolha do projeto e podem ser ajustados por quem usa.
-
-## Pensado para não atrapalhar
-
-- Fora dos recados, o robô **não ocupa a tela** (há a opção de deixá-lo transparente).
-- Avisos próximos aparecem **em um balão só**.
-- Sem resposta, o robô **pisca e chama de novo**, sem tirar o foco do teclado.
-- A janela **não rouba o foco do teclado**.
-- Cada aviso pode ser adiado por 5 minutos.
-- **Modo reunião** silencia o robô por 1 hora.
-- Tela bloqueada não recebe aviso, e uma ausência longa já conta como pausa.
-- O robô pode ser arrastado, escondido ou fechado pelo ícone perto do relógio.
+- Sem vigiar ninguém: o histórico fica só no computador da pessoa.
+- O app não ouve, não vê e não anota o que a pessoa faz.
+- Nenhum dado é enviado pela internet.
 
 ## Tecnologias
 
 | Tecnologia | Para que é usada |
 |---|---|
 | **Python** | Linguagem do projeto |
-| **PySide6** | Janela do robô, balões e ícone perto do relógio |
+| **PySide6** | Janela do personagem, cartão de fala e ícone perto do relógio |
 | **pytest** | Testes automatizados |
 | **PyInstaller** | Gera o programa para Windows |
 
@@ -66,9 +67,7 @@ Os intervalos são uma escolha do projeto e podem ser ajustados por quem usa.
 
 ## Situação
 
-Primeira versão funcionando no Windows, com **116 testes automatizados**.
-
-Próximos passos: imagem própria do robô bebendo água e, mais adiante, voz.
+Funcionando no Windows, com **307 testes automatizados**, em fase de uso e melhorias.
 
 ## Quer conhecer o código?
 
