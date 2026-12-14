@@ -6,7 +6,7 @@ Um personagem no canto da tela que ajuda a **prevenir o burnout e a ansiedade no
 
 > **Repositório de portfólio.** Mostra o que o projeto faz. O código-fonte fica em um repositório privado.
 
-![Robô do PomoWork em quatro momentos: bom dia, pergunta do horário, hora da água e despedida](imagens/telas.png)
+![Personagem do PomoWork em quatro momentos: bom dia, pergunta do horário, hora da água e levantar](imagens/personagem.png)
 
 ## O que ele faz
 
@@ -24,12 +24,6 @@ Ao longo do dia, o personagem faz companhia e lembra, com carinho, de cuidar de 
 Tudo isso respeitando o seu trabalho: se o microfone ou a câmera estiverem em uso, o aviso espera. Dá para adiar quando não for um bom momento, e a janela não atrapalha quem está digitando.
 
 Há também um histórico das pausas, que só a própria pessoa vê e pode apagar quando quiser.
-
-## Seu próprio personagem
-
-O robô é o desenho padrão, mas dá para trocar por um personagem feito para a pessoa. Este é o meu:
-
-![Personagem da autora em quatro momentos: bom dia, pergunta do horário, hora da água e levantar](imagens/personagem.png)
 
 ## Privacidade
 
