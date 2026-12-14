@@ -10,39 +10,20 @@ Um personagem no canto da tela que ajuda a **prevenir o burnout e a ansiedade no
 
 ## O que ele faz
 
-**Pausas ao longo do dia**
+Ao longo do dia, o personagem faz companhia e lembra, com carinho, de cuidar de si:
 
-- 💧 Água a cada 40 minutos.
-- ☕ Cafezinho ou levantar para esticar o corpo, um de cada vez, a cada 1 hora.
-- 💬 Troca de ideia com os colegas, às 10:00 e às 15:15.
-- 🚻 Banheiro a cada 2 horas.
-- Se a água cair muito perto do cafezinho ou de levantar, ela é pulada, para não juntar aviso demais.
+- ☀️ Dá bom dia e pergunta até que horas você vai
+- 💧 Lembra de beber água
+- ☕ Chama para o cafezinho
+- 🙆 Convida a levantar, espreguiçar e esticar o corpo
+- 💬 Puxa uma conversa com o time
+- 🚻 Lembra da pausa para o banheiro
+- 🍽️ Recebe você na volta do almoço
+- 👋 Avisa quando é hora de ir embora
 
-**Começo e fim do expediente**
+Tudo isso respeitando o seu trabalho: se o microfone ou a câmera estiverem em uso, o aviso espera. Dá para adiar quando não for um bom momento, e a janela não atrapalha quem está digitando.
 
-- Dá bom dia pelo nome, pergunta até que horas a pessoa vai e chama na volta do almoço.
-- Avisa quando o horário está chegando e se despede.
-- Depois do horário, lembra de encerrar a cada 30 minutos, com **Estou saindo** ou **Vou até mais tarde**.
-
-**Respeito ao trabalho**
-
-- Com microfone ou câmera em uso, os avisos esperam.
-- Tela bloqueada ou computador parado contam como pausa.
-- Cada aviso pode ser adiado por 5 minutos.
-- Modo reunião silencia por 1 hora.
-- A janela não rouba o foco do teclado, e um clique no personagem tira ele da frente.
-
-**Meu histórico**
-
-- A própria pessoa vê entrada, saída, pausas e tempo parado dos últimos 30 dias e pode apagar quando quiser. Não é registro de ponto.
-
-**Visual**
-
-- Personagem com movimento, que muda conforme o momento.
-- A fala aparece em um cartão ao lado, depois que o personagem chega.
-- As frases e os botões variam, para não repetir sempre o mesmo aviso.
-
-Os horários, o tamanho do desenho e o nome são ajustados em **Configurações**. O app pode abrir junto com o Windows.
+Há também um histórico das pausas, que só a própria pessoa vê e pode apagar quando quiser.
 
 ## Seu próprio personagem
 
